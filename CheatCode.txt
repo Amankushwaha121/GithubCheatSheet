@@ -1,0 +1,44 @@
+# 1️⃣ Setup (only once)
+git config --global user.name "YourGitHubUsername"
+git config --global user.email "youremail@example.com"
+
+# 2️⃣ Go to your project folder
+cd "D:/YourProjectPath"
+
+# 3️⃣ Initialize Git
+git init
+
+# 4️⃣ Add all files
+git add .
+
+# 5️⃣ Commit changes
+git commit -m "Initial commit"
+
+# 6️⃣ Link GitHub repo (create one on GitHub first)
+git remote add origin https://github.com/username/repo-name.git
+
+# 7️⃣ Rename branch to main
+git branch -M main
+
+# 8️⃣ Push project to GitHub
+git push -u origin main
+
+# ❗If error: "rejected - fetch first"
+git pull origin main --allow-unrelated-histories
+:wq          # (save + exit if merge message opens)
+git push -u origin main
+
+# 💣 Force overwrite (if repo empty or reset)
+git push -u origin main --force
+
+# 9️⃣ For future updates
+git add .
+git commit -m "Update message"
+git push
+
+# 🧠 Useful
+git status            # check changes
+git log               # commit history
+git remote -v         # show linked repo
+git fetch origin main # get latest from remote
+git merge main        # merge if needed
